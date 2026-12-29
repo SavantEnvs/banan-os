@@ -1,0 +1,9 @@
+project: savantenvs/banan-os
+target: fuzz_libc_fnmatch
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_libc_fnmatch/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_libc_fnmatch
+    libfuzzer: true
+    timeout: 10

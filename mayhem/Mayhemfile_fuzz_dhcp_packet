@@ -1,0 +1,9 @@
+project: savantenvs/banan-os
+target: fuzz_dhcp_packet
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_dhcp_packet/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dhcp_packet
+    libfuzzer: true
+    timeout: 10

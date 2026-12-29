@@ -1,0 +1,9 @@
+project: savantenvs/banan-os
+target: fuzz_netbpm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_netbpm/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_netbpm
+    libfuzzer: true
+    timeout: 10
